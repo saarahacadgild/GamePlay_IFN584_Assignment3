@@ -1,0 +1,13 @@
+GameType=Notakto
+Mode=HumanVsComputer
+CurrentPlayer=0
+BoardCount=3
+Board0=3,3§.:0|.:0|X:0§.:0|X:0|.:0§.:0|.:0|.:0§
+Board1=3,3§.:0|.:0|.:0§.:0|.:0|.:0§.:0|.:0|.:0§
+Board2=3,3§.:0|.:0|.:0§.:0|.:0|.:0§.:0|.:0|.:0§
+MoveCount=2
+Move=Multiboard:0,0,2,X
+Move=Multiboard:0,1,1,X
+Extra:DeadBoards=0,0,0
+Extra:P1Name=Player 1
+Extra:P2Name=Computer (CPU)

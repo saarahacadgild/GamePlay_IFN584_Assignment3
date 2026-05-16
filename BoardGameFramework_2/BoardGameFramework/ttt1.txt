@@ -1,0 +1,14 @@
+GameType=TicTacToe
+Mode=HumanVsHuman
+CurrentPlayer=1
+BoardCount=1
+Board0=3,3§X:0|.:0|.:0§.:0|O:0|.:0§.:0|.:0|X:0§
+MoveCount=3
+Move=Symbol:0,0,X
+Move=Symbol:1,1,O
+Move=Symbol:2,2,X
+Extra:BoardSize=3
+Extra:P1Symbol=X
+Extra:P2Symbol=O
+Extra:P1Name=Player 1
+Extra:P2Name=Player 2
